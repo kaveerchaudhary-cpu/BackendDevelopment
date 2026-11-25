@@ -516,6 +516,29 @@ layout: none
         </ul>
       </section>
 
+      <!-- ================= PROJECT ================= -->
+      <section class="section assignments" id="project">
+        <div class="section-head">
+          <h2>Project</h2>
+          <span class="tally">1 project</span>
+        </div>
+        <p class="section-note">Backend development project and its documentation.</p>
+        <ul class="list">
+
+          <li class="entry">
+            <div class="row">
+              <span class="idx">PBL</span>
+              <a class="main" href="https://github.com/kaveerchaudhary-cpu/Backend-Development-PBL">
+                <span class="name">Backend Development PBL — Todo API</span>
+                <span class="path">Backend-Development-PBL · GitHub repository</span>
+              </a>
+              <a class="report" href="https://github.com/kaveerchaudhary-cpu/Backend-Development-PBL/blob/main/README.md">README.md</a>
+            </div>
+          </li>
+
+        </ul>
+      </section>
+
       <footer>
         Maintained by Kabir Chaudhary ·
         <a href="https://github.com/kaveerchaudhary-cpu/BackendDevelopment">repository on GitHub</a>
