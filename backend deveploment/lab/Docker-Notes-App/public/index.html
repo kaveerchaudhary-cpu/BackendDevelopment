@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Docker Notes App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>📝 Docker Notes App</h1>
+
+        <p class="subtitle">
+            Notes CRUD Application with Docker Persistent Storage
+        </p>
+
+        <div class="note-form">
+
+            <h2>Create / Update Note</h2>
+
+            <input
+                type="text"
+                id="title"
+                placeholder="Enter note title"
+            >
+
+            <textarea
+                id="content"
+                placeholder="Enter your note"
+            ></textarea>
+
+            <button id="saveBtn" onclick="saveNote()">
+                Add Note
+            </button>
+
+            <button
+                id="cancelBtn"
+                onclick="cancelEdit()"
+                style="display: none;"
+            >
+                Cancel Edit
+            </button>
+
+        </div>
+
+        <h2>My Notes</h2>
+
+        <div id="notesList"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
